@@ -1,0 +1,1 @@
+a.join(["i","love","pyhton"])
